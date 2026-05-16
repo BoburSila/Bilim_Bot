@@ -1,1 +1,3 @@
 .env
+echo "Obunachilar/" > .gitignore
+echo "node_modules/" >> .gitignore
